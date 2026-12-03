@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Zeyada&display=swap');
+
+/* PAGE BACKGROUND (soft pink-to-peach) */
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ffd6e8, #fff1c9);
+}
+
+/* ALL PAPERS (cream colored) */
+.paper {
+  background-color: #fffaf0;
+  padding: 20px 100px;
+  transform: rotateZ(-5deg);
+  box-shadow: 1px 15px 20px 0px rgba(0,0,0,0.35);
+  position: absolute;
+}
+
+/* ROUND PAPER IN THE MIDDLE: now a cake */
+.paper.heart {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  padding: 0;
+  border-radius: 50%;
+}
+
+.paper.heart::after {
+  content: "🎂";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 110px;
+}
+
+/* PHOTO PAPERS */
+.paper.image {
+  padding: 10px;
+}
+.paper.image p {
+  font-size: 30px;
+}
+
+img {
+  max-height: 200px;
+  width: 100%;
+  user-select: none;
+}
+
+/* PINK PAPER (the "red" one) */
+.paper.red {
+  background-color: #ff8fb1;
+}
+.paper.red p {
+  color: white;
+  opacity: 1;
+}
+
+/* HANDWRITING TEXT */
+p {
+  font-family: 'Zeyada';
+  font-size: 50px;
+  color: #7a1f5c;
+  opacity: 0.85;
+  user-select: none;
+}
